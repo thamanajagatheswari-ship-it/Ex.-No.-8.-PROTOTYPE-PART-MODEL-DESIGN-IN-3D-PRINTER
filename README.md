@@ -1,6 +1,6 @@
 # Ex. No.   - PROTOTYPE PART MODEL DESIGN IN 3D PRINTER
 
-### DATE: 
+### DATE: 07/12/2026
 ## AIM: 
 ### To prototype the given part model design in 3D Printer.
 
@@ -46,9 +46,11 @@
 ###   7.	Open the file from the USB storage and select the Print option.
 
 ## Output:
+<img width="780" height="477" alt="Screenshot 2026-12-07 132333" src="https://github.com/user-attachments/assets/768089a4-f0cd-4461-a886-09e305b6a737" />
 
-### Name:
-### Register Number:
+
+### Name: Thamana G
+### Register Number: 26018758
 
 ## RESULT:
 ###   Thus a prototype of the given part model is developed using 3D Printer.
