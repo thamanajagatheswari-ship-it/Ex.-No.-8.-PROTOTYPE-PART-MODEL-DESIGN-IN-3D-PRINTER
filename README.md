@@ -46,7 +46,7 @@
 ###   7.	Open the file from the USB storage and select the Print option.
 
 ## Output:
-<img width="780" height="477" alt="Screenshot 2026-12-07 132333" src="https://github.com/user-attachments/assets/768089a4-f0cd-4461-a886-09e305b6a737" />
+<img width="780" height="477" alt="Screenshot 2026-12-07 132333" src="https://github.com/user-attachments/assets/6978adac-4c4e-45bb-aeed-f4f30149b8ee" />
 
 
 ### Name: Thamana G
